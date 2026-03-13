@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    /* Basic Options */
+    "target": "ES6",                          // Standard for Node.js apps
+    "module": "commonjs",                    // Required for Node.js execution
+    "rootDir": "./src",                      // Source code location [cite: 55]
+    "outDir": "./dist",                     // Compiled output location [cite: 55]
+    
+    /* Strict Type-Checking Options */
+    "strict": true,                          // MANDATORY Requirement 
+    "noImplicitAny": true,                   // Ensures strong type safety 
+    "strictNullChecks": true,                // Part of strict mode requirements
+    
+    /* Module Resolution Options */
+    "moduleResolution": "node",
+    "esModuleInterop": true,                 // Allows clean imports
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*"],                   // Only compile files in src
+  "exclude": ["node_modules", "tests"]       // Ignore tests during build
+}
