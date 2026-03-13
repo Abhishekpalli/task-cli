@@ -1,4 +1,13 @@
 {
+  "name": "task-cli",
+  "version": "1.0.0",
+  "description": "CLI-Based Task Management System",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/node": "^25.5.0",
