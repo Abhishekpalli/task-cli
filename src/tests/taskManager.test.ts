@@ -24,4 +24,9 @@ describe('TaskManager', () => {
         manager.assignTask(1, 'Abhishek');
         // This fulfills US4
     });
+
+    test('List Tasks: Verify listing functionality', () => {
+    manager.createTask('Test List');
+    manager.listTasks();
+});
 });
